@@ -1,0 +1,5 @@
+No Power Shell modo ADM: 
+	Get-ExecutionPolicy: o padrão é modo Restricted
+	Set-ExecutionPolicy AllSigned -Force: muda para AllSigned
+	python -m venv venv: cria a pasta de ambiente virtual
+	.\venv\Scripts\activate: cria o ambiente virtual
